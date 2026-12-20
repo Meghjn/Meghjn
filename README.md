@@ -6,7 +6,7 @@
 
 **GAMES • PROGRAMMING • NEW IDEAS**
 
-![Games][games] ![Programming][programming] ![New ideas][ideas]
+![][games] ![][programming] ![][ideas]
 
 ## About me
 
