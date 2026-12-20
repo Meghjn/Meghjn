@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#171b36"/><stop offset=".55" stop-color="#121a30"/><stop offset="1" stop-color="#102c3b"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#b28cff"/><stop offset=".55" stop-color="#7d6afa"/><stop offset="1" stop-color="#57d7e8"/>
+    </linearGradient>
+    <linearGradient id="pad" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#a99cff"/><stop offset="1" stop-color="#6259ce"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" rx="28" fill="url(#bg)"/>
+  <circle cx="1030" cy="65" r="220" fill="#5344a3" opacity=".12"/>
+  <circle cx="1110" cy="315" r="210" fill="#3dc7d2" opacity=".09"/>
+  <path d="M0 300 C260 250 390 360 640 318 S1000 285 1200 335 V360 H0Z" fill="#916df5" opacity=".09"/>
+  <rect x="17" y="17" width="1166" height="326" rx="19" fill="none" stroke="#bcb4ff" stroke-opacity=".14"/>
+  <path d="M74 66h38" stroke="#67d9e7" stroke-width="4" stroke-linecap="round"/>
+  <text x="128" y="72" fill="#9bdde9" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3">GAMES / PROGRAMMING / IDEAS</text>
+  <text x="72" y="169" fill="#f6f5ff" font-family="Segoe UI,Arial,sans-serif" font-size="72" font-weight="700" letter-spacing="-2">BurakMCU</text>
+  <rect x="74" y="192" width="70" height="5" rx="2.5" fill="url(#glow)"/>
+  <text x="74" y="239" fill="#b9c5e4" font-family="Segoe UI,Arial,sans-serif" font-size="23">Games, code, and the ideas in between.</text>
+  <circle cx="79" cy="290" r="4" fill="#6edee7"/><circle cx="99" cy="290" r="4" fill="#a590ff"/><circle cx="119" cy="290" r="4" fill="#f5a7d8"/>
+  <circle cx="890" cy="188" r="140" fill="#8d79ff" opacity=".09"/>
+  <circle cx="890" cy="188" r="125" fill="none" stroke="#aaa0ff" stroke-opacity=".28" stroke-width="2"/>
+  <text x="857" y="132" fill="#8ce4ea" font-family="Consolas,monospace" font-size="40" font-weight="700">&lt;/&gt;</text>
+  <path d="M842 166 C810 159 799 177 791 204 L775 252 Q767 281 784 286 Q801 291 827 260 L841 246 H920 L935 260 Q960 291 977 286 Q994 281 986 252 L970 204 C962 177 951 159 919 166 L902 172 H859Z" fill="url(#pad)" stroke="#cfc8ff" stroke-width="3"/>
+  <path d="M825 203v30 M810 218h30" fill="none" stroke="#302d5d" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="864" cy="228" r="10" fill="#39336d"/><circle cx="905" cy="228" r="10" fill="#39336d"/>
+  <circle cx="940" cy="197" r="6" fill="#f9afd9"/><circle cx="951" cy="208" r="6" fill="#7fe4e8"/><circle cx="929" cy="208" r="6" fill="#f4d88c"/><circle cx="940" cy="219" r="6" fill="#ded5ff"/>
+</svg>
