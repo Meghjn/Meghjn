@@ -18,7 +18,7 @@ Interested in all aspects of games and programming, exploring ideas through code
 | :--- | :--- |
 | Exploring all aspects of games and the experiences they create.<br/><br/>**GAMES · INTERACTIVE EXPERIENCES** | Exploring ideas through code and hands-on development.<br/><br/>**CODE · TOOLS** |
 | **🧊 03 · 3D MODELING**<br/><br/>Working with 3D modeling and creative ideas.<br/><br/>**MODELING · 3D** | **🪟 04 · WINDOWS PROGRAMS**<br/><br/>Creating programs for Windows.<br/><br/>**WINDOWS · SOFTWARE** |
-| **✨ 05 · EXPERIMENTATION**<br/><br/>Discovering and trying out new concepts.<br/><br/>**EXPLORATION · NEW IDEAS** | **💡 06 · CREATIVE IDEAS**<br/><br/>Exploring the ideas between games, code and 3D modeling.<br/><br/>**GAMES · CODE · 3D** |
+| **✨ 05 · EXPERIMENTATION**<br/><br/>Discovering and trying out new concepts.<br/><br/>**EXPLORATION · NEW IDEAS** | **💡 06 · CREATIVE IDEAS**<br/><br/>Exploring connections between games, code and 3D modeling.<br/><br/>**GAMES · CODE · 3D** |
 
 ## Explore
 
