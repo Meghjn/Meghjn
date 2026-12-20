@@ -1,6 +1,6 @@
 ![BurakMCU](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,30:1f6feb,55:8250df,100:0d1117&height=220&section=header&text=BurakMCU&fontSize=54&fontColor=ffffff&fontFamily=Georgia&animation=fadeIn)
 
-![Games, programming and new ideas][typing]
+![Games, programming and new ideas; exploring code and creative concepts][typing]
 
 # Hi, I'm BurakMCU
 
