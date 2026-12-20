@@ -24,7 +24,7 @@ Interested in all aspects of games and programming, exploring ideas through code
 
 *Games, code, and the ideas in between.*
 
-![Decorative wave][footer]
+![][footer]
 
 [games]: https://img.shields.io/badge/GAMES-1f6feb?style=for-the-badge
 [programming]: https://img.shields.io/badge/PROGRAMMING-8250df?style=for-the-badge
