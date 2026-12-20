@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220">
+<defs>
+<linearGradient id="g"><stop stop-color="#0d1117"/><stop offset=".3" stop-color="#1f6feb"/><stop offset=".55" stop-color="#8250df"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
+<radialGradient id="fade"><stop offset=".50" stop-color="White"/><stop offset="1" stop-color="black"/></radialGradient>
+<mask id="edge"><rect width="1200" height="220" fill="url(#fade)"/></mask>
+</defs>
+<g mask="url(#edge)"><rect width="1200" height="220" fill="url(#g)"/>
+<path fill="#122545" opacity=".42" d="M0 180 C200 145 400 198 600 175 S1000 150 1200 180 V220 H0Z">
+<animate attributeName="d" dur="8s" repeatCount="indefinite" values="M0 180 C200 145 400 198 600 175 S1000 150 1200 180 V220 H0Z;M0 175 C200 205 400 150 600 180 S1000 200 1200 175 V220 H0Z;M0 180 C200 145 400 198 600 175 S1000 150 1200 180 V220 H0Z"/>
+</path></g>
+<text x="600" y="128" text-anchor="middle" font-family="Georgia,serif" font-size="54" font-weight="700" fill="#ffffff" opacity="1"><animate attributeName="opacity" from="0" to="1" dur="1.4s" fill="freze"/>BurakMCU</text>
+</svg>
